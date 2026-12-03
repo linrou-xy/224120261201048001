@@ -21,7 +21,7 @@ function runDemoQuery() {
 
   demoCode.value = "";
   result.textContent = "";
-  window.location.href = "images/2.jpg";
+  window.location.href = "images/15000.jpg";
 }
 
 search.addEventListener("click", runDemoQuery);
